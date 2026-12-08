@@ -99,7 +99,7 @@ L'ESP32 constitue l'unité de commande du système électronique.
 
 ### Étape 2 : Connexion du relais à l'ESP32
 
-Connecter la broche de commande du module relais au GPIO 27 défini dans le programme Arduino ./Algorithme/ .
+Connecter la broche de commande du module relais au GPIO 26 défini dans le programme Arduino ./Algorithme/ .
 
 Les connexions d'alimentation et de masse du module relais doivent également respecter les spécifications de son modèle et du montage utilisé.
 
@@ -114,7 +114,7 @@ Le capteur DHT11 possède trois connexions principales :
 Relier :
 - VCC au 3,3 V de l'ESP32 si le module utilisé accepte cette alimentation.
 - GND au GND de l'ESP32.
-- DATA au GPIO 26 comme défini dans le programme Arduino /Algorithme/ .
+- DATA au GPIO 25 comme défini dans le programme Arduino /Algorithme/ .
 
 Connecter l'ESP32 à l'ordinateur à l'aide d'un câble USB.
 
