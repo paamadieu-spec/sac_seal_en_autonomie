@@ -17,11 +17,12 @@ Les principaux composants utilisés sont :
 - ESP32-WROOM-32.
 - Capteur de température et d'humidité DHT11.
 - Module relais.
-- Ventilateur 24 V.
+- Ventilateur .
 - Deux batteries rechargeables.
 - Interrupteur à bascule.
 - Fils de connexion (fils Dupont).
 - Câble USB pour programmer l'ESP32.
+-batterie externe.
 - Multimètre pour contrôler les tensions électriques.
 ## 2. Matériel nécessaire
 
@@ -50,9 +51,6 @@ Le système utilise deux batteries rechargeables montées en série pour aliment
 2. Relier la borne positive de la première batterie à la borne négative de la deuxième batterie.
 3. Les deux bornes restantes constituent les sorties positive et négative du bloc d'alimentation.
 
-
-Relier la borne positive de la première batterie
-à la borne négative de la deuxième batterie.
 
 ![Batteries montées en série](les%20images%20du%20materiel%20electoniques/Les%202%20batteries%20en%20serie.jpeg)
 
@@ -101,7 +99,7 @@ L'ESP32 constitue l'unité de commande du système électronique.
 
 ### Étape 2 : Connexion du relais à l'ESP32
 
-Connecter la broche de commande du module relais au GPIO défini dans le programme Arduino.
+Connecter la broche de commande du module relais au GPIO 27 défini dans le programme Arduino ./Algorithme/ .
 
 Les connexions d'alimentation et de masse du module relais doivent également respecter les spécifications de son modèle et du montage utilisé.
 
@@ -116,7 +114,7 @@ Le capteur DHT11 possède trois connexions principales :
 Relier :
 - VCC au 3,3 V de l'ESP32 si le module utilisé accepte cette alimentation.
 - GND au GND de l'ESP32.
-- DATA au GPIO défini dans le programme Arduino.
+- DATA au GPIO 26 comme défini dans le programme Arduino ./Algorithme/ .
 
 Connecter l'ESP32 à l'ordinateur à l'aide d'un câble USB.
 
@@ -133,7 +131,7 @@ Connecter l'ESP32 à l'ordinateur à l'aide d'un câble USB.
 1. Ouvrir Arduino IDE.
 2. Ouvrir le fichier contenant le programme de commande du système.
 3. Vérifier les broches GPIO définies dans le programme.
-4. Vérifier que les bibliothèques nécessaires sont installées.
+4. Vérifier que la bibliothèque  DHT11 sensor library by adafruit est installée.
 
 ### Étape 2 : Configuration de la carte
 
@@ -159,17 +157,17 @@ En cas de problème lors du fonctionnement :
 2. Contrôler la tension de sortie du bloc de batteries avec un multimètre.
 3. Vérifier la polarité des connexions.
 4. Vérifier les branchements du relais et du ventilateur.
-5. Vérifier les GPIO utilisés dans le programme.
+5. Vérifier les GPIO() utilisés dans le programme.
 6. Vérifier les connexions du capteur DHT11.
-7. Comparer le montage physique avec le schéma de simulation disponible dans `03_Simulation_Wokwi/`.
+7. Comparer le montage physique avec le schéma de simulation disponible dans `./03_Simulation_Wokwi/`.
 8. Vérifier les messages d'erreur dans Arduino IDE et dans le moniteur série.
 
 ## 8. Ressources disponibles
 
 | Fichier | Description |
 |---|---|
-| `Le matériel électronique utilisé.pdf` | Présentation du matériel électronique. |
-| `Schema Circuit.png` | Schéma électrique du montage. |
-| `les images du materiel electoniques/` | Photographies des composants et des connexions. |
+| `./Le matériel électronique utilisé.pdf` | Présentation du matériel électronique. |
+| `./Schema Circuit.png` | Schéma électrique du montage. |
+| `./les images du materiel electoniques/` | Photographies des composants et des connexions. |
 
 

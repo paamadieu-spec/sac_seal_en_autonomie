@@ -4,6 +4,9 @@
 
 SEAL est un projet visant à améliorer les conditions de déplacement des personnes pratiquant des activités sportives, en proposant une solution pour faciliter le transport et le stockage temporaire de leurs équipements après une activité sportive.
 
+
+![Description de l'image](<Fabrication et aménagement du sac/images de la creation/sac_complet.jpeg>)
+
 ## 2. Problématique
 
 Comment limiter les contraintes liées au transport et au stockage temporaire d’affaires humides après une activité sportive lorsqu’elles ne peuvent pas être séchées immédiatement ?
@@ -33,7 +36,6 @@ Les fonctionnalités identifiées pour le projet sont les suivantes :
 7. Pilotage manuel.
 8. Pilotage automatique.
 9. Suivi de la température et de l'humidité.
-10. Autonomie énergétique.
 
 ## 4. Organisation du projet
 
