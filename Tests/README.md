@@ -24,7 +24,7 @@ Pour chaque essai :
 Le taux de diminution de masse est calculé avec la formule suivante :
 
 \[
-T = \frac{M_i-M_f}{M_i}\times 100
+T = (M_i-M_f/M_i)*100
 \]
 
 Avec :
