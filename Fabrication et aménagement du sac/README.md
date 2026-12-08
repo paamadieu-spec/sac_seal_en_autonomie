@@ -58,7 +58,7 @@ Nous avons réalisé une modélisation 3D d'une réglette présentant une forme 
 
 ### 4.2. Fixation de la réglette
 
-Pour maintenir la réglette sur les côtés du sac, nous avons utilisé du scratch. Ce système permet de fixer et de retirer facilement la réglette.
+Pour maintenir la réglette sur les côtés du sac, nous avons utilisé du tisu. Ce système permet de fixer la réglette.
 
 Un emplacement est également prévu pour intégrer le dispositif de parfum.
 
@@ -126,7 +126,7 @@ L'organisation des composants respecte la séparation entre la partie sèche et 
 - Les composants électroniques principaux sont regroupés dans le boîtier principal, placé dans la partie sèche.
 - La batterie est placée dans son boîtier annexe.
 - Le capteur et le ventilateur sont positionnés en fonction de leurs rôles respectifs.
-- Les câbles traversant la partie humide bénéficient d'une protection adaptée.
+- Les câbles traversant la partie humide doivent être passés dans une gaine afin de beneficier d'une protection  bénéficient d'une protection adaptée.
 
 ## 7. Modélisations 3D
 

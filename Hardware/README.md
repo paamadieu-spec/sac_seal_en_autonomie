@@ -114,7 +114,7 @@ Le capteur DHT11 possède trois connexions principales :
 Relier :
 - VCC au 3,3 V de l'ESP32 si le module utilisé accepte cette alimentation.
 - GND au GND de l'ESP32.
-- DATA au GPIO 26 comme défini dans le programme Arduino ./Algorithme/ .
+- DATA au GPIO 26 comme défini dans le programme Arduino /Algorithme/ .
 
 Connecter l'ESP32 à l'ordinateur à l'aide d'un câble USB.
 
