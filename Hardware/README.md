@@ -42,7 +42,9 @@ Les principaux composants utilisés sont :
 
 ![Ventilateur](les%20images%20du%20materiel%20electoniques/ventilateur.jpeg)
 ## 3. Préparation de l'alimentation électrique
+Schéma final de l'assemblage 
 
+![schéma final](les%images%du%materiel%electoniques\image-29ed8797-1024x510.png)
 Le système utilise deux batteries rechargeables montées en série pour alimenter le ventilateur.
 
 ### Étape 1 : Assemblage des batteries
