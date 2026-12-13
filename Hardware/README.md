@@ -44,7 +44,7 @@ Les principaux composants utilisés sont :
 ## 3. Préparation de l'alimentation électrique
 Schéma final de l'assemblage 
 
-![schéma final](les%images%du%materiel%electoniques\image-29ed8797-1024x510.png)
+![schéma final](les%images%du%materiel%electoniques\image-29ed8797-1024x510.jpeg)
 Le système utilise deux batteries rechargeables montées en série pour alimenter le ventilateur.
 
 ### Étape 1 : Assemblage des batteries
